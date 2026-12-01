@@ -1,0 +1,7 @@
+D:\vs26\Text Data Analyzer Project\bin\Debug\Text Data Analyzer Project.exe.config
+D:\vs26\Text Data Analyzer Project\bin\Debug\Text Data Analyzer Project.exe
+D:\vs26\Text Data Analyzer Project\bin\Debug\Text Data Analyzer Project.pdb
+D:\vs26\Text Data Analyzer Project\obj\Debug\Text Data Analyzer Project.csproj.AssemblyReference.cache
+D:\vs26\Text Data Analyzer Project\obj\Debug\Text Data Analyzer Project.csproj.CoreCompileInputs.cache
+D:\vs26\Text Data Analyzer Project\obj\Debug\Text Data Analyzer Project.exe
+D:\vs26\Text Data Analyzer Project\obj\Debug\Text Data Analyzer Project.pdb
